@@ -1,0 +1,358 @@
+<style>
+
+body{
+    background:#e5e5e5;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.contenedor{
+    width:1000px;
+    margin:auto;
+}
+
+.encabezado{
+    background:#b9d3ec;
+    padding:25px;
+    display:flex;
+    justify-content:space-between;
+}
+
+.caja{
+    background:white;
+    border-radius:25px;
+    padding:20px;
+}
+
+.izquierda{
+    width:58%;
+}
+
+.derecha{
+    width:30%;
+    text-align:center;
+}
+
+.seccion{
+    background:#d8d8d8;
+    padding:20px;
+}
+
+.titulo{
+    font-weight:bold;
+    color:#3d4c5e;
+    margin-bottom:15px;
+}
+
+.fila{
+    display:flex;
+    gap:20px;
+    margin-bottom:15px;
+}
+
+.columna{
+    flex:1;
+}
+
+label{
+    font-weight:bold;
+    color:#3d4c5e;
+    display:block;
+    margin-bottom:5px;
+}
+
+input,
+select,
+textarea{
+    width:100%;
+    border:none;
+    border-bottom:2px solid #cfcfcf;
+    background:transparent;
+    padding:6px;
+}
+
+textarea{
+    height:100px;
+    resize:none;
+}
+
+.captcha{
+    background:#5e8bc5;
+    text-align:center;
+    padding:30px;
+}
+
+.codigo{
+    background:white;
+    display:inline-block;
+    padding:10px 25px;
+    font-size:30px;
+    letter-spacing:5px;
+    margin-bottom:15px;
+}
+
+.boton{
+    margin-top:20px;
+}
+
+button{
+    padding:12px 25px;
+    border-radius:10px;
+    border:2px solid #777;
+    background:#efefef;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<div class="encabezado">
+
+<div class="caja izquierda">
+
+<label>ESTABLECIMIENTO DE SALUD U OFICINA DE SEGUROS</label>
+
+<select>
+<option>SELECCIONE</option>
+</select>
+
+<br>
+
+<label>DIRECCIÓN</label>
+
+<hr>
+
+<label>FECHA</label>
+20/06/2026
+
+<hr>
+
+<label>HORA</label>
+12:00:00
+
+</div>
+
+<div class="caja derecha">
+
+<h2>
+HOJA DE RECLAMACIÓN EN SALUD
+</h2>
+
+</div>
+
+</div>
+
+<form action="/guardar" method="POST">
+
+<div class="seccion">
+
+<div class="titulo">
+1. IDENTIFICACIÓN DEL USUARIO O TERCERO LEGITIMADO
+</div>
+
+<div class="fila">
+
+<div class="columna">
+
+<label>DOCUMENTO DE IDENTIDAD</label>
+
+<input type="text" name="documento">
+
+</div>
+
+<div class="columna">
+
+<label>N° DOCUMENTO</label>
+
+<input type="text">
+
+</div>
+
+</div>
+
+<div class="fila">
+
+<div class="columna">
+
+<label>NOMBRE O RAZÓN SOCIAL</label>
+
+<input type="text" name="nombre">
+
+</div>
+
+<div class="columna">
+
+<label>E-MAIL</label>
+
+<input type="email" name="email">
+
+</div>
+
+</div>
+
+<div class="fila">
+
+<div class="columna">
+
+<label>DOMICILIO</label>
+
+<input type="text">
+
+</div>
+
+<div class="columna">
+
+<label>TELÉFONO</label>
+
+<input type="text" name="telefono">
+
+</div>
+
+</div>
+
+</div>
+
+<div class="seccion">
+
+<div class="titulo">
+2. IDENTIFICACIÓN DE QUIEN PRESENTA EL RECLAMO
+</div>
+
+<div class="fila">
+
+<div class="columna">
+
+<label>DOCUMENTO</label>
+
+<input type="text">
+
+</div>
+
+<div class="columna">
+
+<label>N° DOCUMENTO</label>
+
+<input type="text">
+
+</div>
+
+</div>
+
+<div class="fila">
+
+<div class="columna">
+
+<label>NOMBRE</label>
+
+<input type="text">
+
+</div>
+
+<div class="columna">
+
+<label>E-MAIL</label>
+
+<input type="text">
+
+</div>
+
+</div>
+
+</div>
+
+<div class="seccion">
+
+<div class="titulo">
+3. DETALLE DEL RECLAMO
+</div>
+
+<div class="fila">
+
+<div class="columna">
+
+<label>ÁREA</label>
+
+<select>
+<option>SELECCIONE</option>
+</select>
+
+</div>
+
+<div class="columna">
+
+<label>SERVICIO</label>
+
+<select>
+<option>SELECCIONE</option>
+</select>
+
+</div>
+
+</div>
+
+<label>DESCRIPCIÓN DE LOS HECHOS</label>
+
+<textarea name="descripcion"></textarea>
+
+</div>
+
+<div class="seccion">
+
+<div class="fila">
+
+<div class="columna">
+
+<label>
+4. AUTORIZO NOTIFICACIÓN DEL RESULTADO DEL RECLAMO
+</label>
+
+</div>
+
+<div class="columna">
+
+<input type="radio" name="autoriza"> SI
+<input type="radio" name="autoriza"> NO
+
+</div>
+
+</div>
+
+</div>
+
+<div class="captcha">
+
+<div class="codigo">
+WT91
+</div>
+
+<br>
+
+<label style="color:white;">
+Ingrese el código CAPTCHA
+</label>
+
+<br><br>
+
+<input style="width:150px;background:white;">
+
+<div class="boton">
+
+<button type="submit">
+INGRESAR RECLAMO
+</button>
+
+</div>
+
+</div>
+
+</form>
+
+</div>
+
+</body>
+</html>
